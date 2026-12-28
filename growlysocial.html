@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Growly Social | Kafeler için QR menü ve web sitesi</title>
+<meta property="og:title" content="Growly Social | QR menü ve web sitesi">
+<meta property="og:description" content="Kafe ve restoranlar için 8 dilde menü, web sitesi ve WhatsApp rezervasyon.">
+<meta property="og:type" content="website">
+<meta name="description" content="Kafe ve restoranlar için 8 dilde QR menü, web sitesi ve WhatsApp rezervasyon.">
+<meta name="theme-color" content="#c81e36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M8 3h24a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H18l-9 7v-7H8a6 6 0 0 1-6-6V9a6 6 0 0 1 6-6z' fill='%23c81e36'/%3E%3Cpath d='M9 14l4.500 7 4.500-7 4.500 7 4.500-7 4 7' fill='none' stroke='%23fff' stroke-width='3.500' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+/* Çay tabağı: kırmızı, beyaz, demli çay */
+:root{color-scheme:light;--red:#c81e36;--deep:#8f1024;--ink:#2a0a11;--soft:#6d4a50;--tea:#f0a03c;--pale:#fbecee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,50px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:22px;font-weight:700;line-height:1.2}
+p{margin:0;max-width:60ch}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+.w{max-width:1160px;margin:0 auto;padding-inline:20px}
+section{padding-block:72px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 26px;border-radius:14px;font-weight:600;text-decoration:none;background:var(--red);color:#fff}
+.s{font-size:14px;color:var(--soft)}
+:focus-visible{outline:3px solid var(--tea);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff;overflow:hidden;position:relative}
+.top{display:flex;align-items:center;gap:26px;padding-block:18px}
+.logo{display:flex;align-items:center;gap:11px;font:800 23px/1 Gabarito,system-ui,sans-serif;text-decoration:none;margin-inline-end:auto}
+.logo svg{width:38px;height:38px}
+.top a:not(.logo){text-decoration:none;font-weight:500;padding-block:12px}
+.hg{display:grid;gap:34px;padding-block:26px 0}
+h1{font-size:clamp(42px,7vw,76px);font-weight:800;letter-spacing:-.02em}
+.hero p{font-size:19px;margin-top:18px;max-width:36ch}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .b{background:#fff;color:var(--deep)}.hero .b.o{background:var(--deep);color:#fff}
+.table{position:relative;display:grid;justify-items:center;padding-bottom:44px}
+.cay{position:absolute;width:290px;right:-118px;top:86px}
+.tel{position:relative;width:min(300px,78vw);background:var(--ink);border-radius:38px;padding:11px;margin-inline-end:42px}
+.ek{background:#fff;color:var(--ink);border-radius:28px;padding:20px 18px 12px;height:460px;overflow:hidden;display:flex;flex-direction:column}
+.ek i{margin-top:auto;font-style:normal;font-weight:600;text-align:center;background:var(--red);color:#fff;border-radius:12px;padding:12px}
+.ek b{display:block;font:800 23px/1.1 Gabarito,system-ui,sans-serif}
+.ek ul{list-style:none;margin:10px 0 0;padding:0}
+.ek li{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:12px 0;border-top:1px solid #ecd9dc;line-height:1.3}
+.ek li strong{font-weight:600}.ek li span{font-weight:600;color:var(--red)}
+.ek li small{grid-column:1/-1;font-size:13px;color:var(--soft);margin-top:3px}
+.dil{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px;max-width:430px}
+.dil button{min-height:44px;padding:0 15px;border-radius:12px;border:0;background:var(--deep);color:#fff;font-weight:500}
+.dil button[aria-pressed=true]{background:#fff;color:var(--deep);font-weight:600}
+.table .s{position:relative;color:#ffe3e6;font-size:14px;margin-top:14px;text-align:center}
+@media(max-width:899px){.top a.n{display:none}}
+@media(min-width:900px){.hg{grid-template-columns:1.1fr 1fr;align-items:center;padding-block:10px 40px}.cay{width:380px;right:-70px;top:34px}.table{padding-bottom:20px}}
+</style>
+<div class="hero"><div class="w">
+<header class="top">
+<a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 3h24a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H18l-9 7v-7H8a6 6 0 0 1-6-6V9a6 6 0 0 1 6-6z" fill="#fff"/><path d="M9 14l4.500 7 4.500-7 4.500 7 4.500-7 4 7" fill="none" stroke="#c81e36" stroke-width="3.500" stroke-linejoin="round" stroke-linecap="round"/></svg>Growly Social</a>
+<a class="n" href="#nasil">Nasıl çalışır</a><a class="n" href="#fiyat">Fiyatlar</a><a class="n" href="#soru">Sorular</a>
+</header>
+<div class="hg">
+<div><h1>Menünüz, müşterinizin dilini konuşsun</h1>
+<p>Kafe ve restoranlar için 8 dilde QR menü, web sitesi ve WhatsApp’tan masa rezervasyonu.</p>
+<div class="act"><a class="b wa" href="#iletisim">WhatsApp’tan yazın</a><a class="b o" href="#fiyat">Fiyatları görün</a></div></div>
+<div class="table">
+<svg class="cay" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="208" r="188" fill="#8f1024"/><circle cx="200" cy="200" r="188" fill="#fff"/><g id="dilim" fill="#c81e36"></g><circle cx="200" cy="200" r="112" fill="#fff"/><circle cx="200" cy="200" r="112" fill="none" stroke="#c81e36" stroke-width="5"/><circle cx="200" cy="200" r="74" fill="#f6e3e5"/><circle cx="200" cy="200" r="66" fill="#a8380f"/><circle cx="200" cy="200" r="54" fill="#cf5a17"/><path d="M160 184a46 46 0 0 1 34-28" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".75"/></svg>
+<div class="tel"><div class="ek" id="ek" aria-live="polite"><b>Mavi Kedi Kahve</b><ul id="liste"></ul><i id="ayirt"></i></div></div>
+<div class="dil" id="dil" role="group" aria-label="Örnek menünün dili"></div>
+<p class="s">Bir dil seçin, menü değişsin. Kafe, ürünler ve fiyatlar örnektir.</p>
+</div></div>
+</div></div>
+
+<style>
+.adim{display:grid;gap:44px;margin-top:44px}
+.adim h3{margin:18px 0 8px}
+.rs{height:210px;border-radius:20px;background:var(--pale);display:grid;place-items:center;overflow:hidden;padding:16px}
+.rs svg{height:178px;width:auto;max-width:100%}
+.bal{background:#d9f5dc;color:#0f3318;border-radius:16px 16px 4px 16px;padding:14px 16px;font-size:15px;line-height:1.45;white-space:pre-line}
+@media(min-width:800px){.adim{grid-template-columns:repeat(3,1fr);gap:32px}}
+</style>
+<section id="nasil"><div class="w"><h2>Müşteri okutur, seçer, masasını ayırtır</h2>
+<div class="adim">
+<div><div class="rs"><svg viewBox="0 0 200 178" aria-hidden="true"><path d="M40 160h120l12 14H28z" fill="#8f1024"/><rect x="46" y="6" width="108" height="154" rx="12" fill="#c81e36"/><rect x="60" y="24" width="80" height="80" rx="8" fill="#fff"/><g id="qr" fill="#2a0a11"></g><path d="M66 122h68M78 138h44" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg></div>
+<h3>Masadaki QR’ı okutur</h3><p>Uygulama indirmez, üye olmaz. Yalnızca menünüz açılır.</p></div>
+<div><div class="rs"><svg viewBox="0 0 260 178" aria-hidden="true" font-family="Gabarito,system-ui,sans-serif" font-weight="700" font-size="21"><g><rect x="4" y="8" width="150" height="46" rx="14" fill="#c81e36"/><text x="79" y="38" text-anchor="middle" fill="#fff">Kahvaltı</text><rect x="106" y="66" width="150" height="46" rx="14" fill="#2a0a11"/><text x="181" y="97" text-anchor="middle" fill="#fff">فطور</text><rect x="4" y="124" width="150" height="46" rx="14" fill="#f0a03c"/><text x="79" y="154" text-anchor="middle" fill="#2a0a11">Завтраки</text></g></svg></div>
+<h3>Menüyü kendi dilinde görür</h3><p>Ürün, fiyat, içindekiler ve alerjenler. Menü, telefonun diline göre kendiliğinden açılır.</p></div>
+<div><div class="rs"><div class="bal">Merhaba, masa ayırtmak istiyorum.
+Tarih: Cuma, saat 20:00
+Kişi sayısı: 4
+Müşteri dili: Arapça</div></div>
+<h3>WhatsApp’tan masa ayırtır</h3><p>Mesaj size hep Türkçe gelir. Siz onaylayınca rezervasyon kesinleşir.</p></div>
+</div></div></section>
+
+<style>
+.tar{background:var(--ink);color:#fff}
+.tar .w{display:grid;gap:36px}
+.tar dl{margin:0;display:grid;gap:26px}
+.tar dt{font:800 clamp(34px,6vw,54px)/1 Gabarito,system-ui,sans-serif;color:var(--tea)}
+.tar dd{margin:8px 0 0;font-size:18px}
+.tar p{margin-top:18px}.tar .s{color:#d9bfc4}
+@media(min-width:900px){.tar .w{grid-template-columns:1fr 1fr;align-items:center;gap:72px}}
+</style>
+<section class="tar"><div class="w">
+<div><h2>Menüde içindekiler bilgisi artık isteniyor</h2><p>Menünüzü, içindekiler ve alerjenler her ürünün altında görünecek şekilde hazırlıyoruz. Bilgileri siz verirsiniz, biz 8 dile çeviririz.</p>
+<p class="s">Tarihler, zincir olmayan işletmeler için basında açıklanan takvimdir. Kendi yükümlülüğünüzü İlçe Tarım ve Orman Müdürlüğüne sorun.</p></div>
+<dl><div><dt>31 Aralık 2026</dt><dd>İçindekiler bilgisi</dd></div><div><dt>31 Aralık 2027</dt><dd>Kalori bilgisi</dd></div></dl>
+</div></section>
+
+<style>
+.pl{display:grid;gap:20px;margin-top:40px}
+.pl article{border-radius:24px;padding:30px 26px;background:var(--pale);display:flex;flex-direction:column}
+.pl article+article{background:var(--red);color:#fff}
+.pl strong{display:block;font:800 clamp(38px,6vw,56px)/1 Gabarito,system-ui,sans-serif;margin-top:16px}
+.pl em{font-style:normal;font-size:18px;font-weight:600;margin-top:8px}
+.pl ul{margin:22px 0 28px;padding:0;list-style:none}
+.pl li{padding:11px 0;border-top:1px solid #e9c9ce}.pl article+article li{border-color:#e26a7b}
+.pl .b{margin-top:auto}.pl article+article .b{background:#fff;color:var(--deep)}
+@media(min-width:800px){.pl{grid-template-columns:1fr 1fr}.pl article{padding:38px}}
+</style>
+<section id="fiyat"><div class="w"><h2>İki seçenek, net fiyat</h2>
+<div class="pl">
+<article><h3>Tek ödeme</h3><strong>10.000 TL</strong><em>bir defa</em><ul><li>8 dilde QR menü ve web sitesi</li><li>WhatsApp rezervasyon</li><li>Baskıya hazır QR</li><li>3 ay fiyat ve ürün değişikliği</li></ul><a class="b wa" href="#iletisim">Bunu istiyorum</a></article>
+<article><h3>Aylık destekli</h3><strong>7.500 TL</strong><em>+ ayda 500 TL</em><ul><li>8 dilde QR menü ve web sitesi</li><li>WhatsApp rezervasyon</li><li>Baskıya hazır QR</li><li>Her ay fiyat ve ürün değişikliği</li></ul><a class="b wa" href="#iletisim">Bunu istiyorum</a></article>
+</div><p class="s" style="margin-top:18px">%50 kapora ile başlıyoruz, kalanı site yayına girince ödersiniz. QR baskısı ve fotoğraf çekimi dahil değildir.</p>
+</div></section>
+
+<style>
+.so{background:var(--pale)}
+.so .w{display:grid;gap:30px}
+details{border-top:2px solid #e9c9ce}details:last-child{border-bottom:2px solid #e9c9ce}
+summary{list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:66px;font:700 20px/1.25 Gabarito,system-ui,sans-serif;cursor:pointer}
+summary::-webkit-details-marker{display:none}summary::after{content:'+';font-size:30px;font-weight:500;color:var(--red)}details[open] summary::after{content:'–'}
+details p{padding-bottom:22px}
+@media(min-width:900px){.so .w{grid-template-columns:1fr 1.5fr;gap:72px}}
+</style>
+<section class="so" id="soru"><div class="w"><h2>Sık sorulan sorular</h2><div>
+<details open><summary>Zaten bir QR menüm var. Neden değiştireyim?</summary><p>Mevcut menünüzde kaç dil var, içindekiler görünüyor mu, masa ayırtılabiliyor mu? Üçü de varsa değiştirmeyin. Yoksa bizimkini ücretsiz bir örnek üzerinde karşılaştırın.</p></details>
+<details><summary>Ne kadar sürer?</summary><p>Kapora ile menü, fotoğraf ve saat bilgileri elimize geçtikten sonra 7 gün.</p></details>
+<details><summary>Alan adı kimin olur?</summary><p>Sizin. Alan adı işletmenizin adına alınır. Ayrılırsanız site de alan adı da sizde kalır.</p></details>
+<details><summary>Hangi diller var?</summary><p>Türkçe, İngilizce, Arapça, Rusça, Almanca, Fransızca, Farsça ve İspanyolca.</p></details>
+<details><summary>Fiyatlarım değişince ne yapacağım?</summary><p>Yeni fiyatları WhatsApp’tan gönderirsiniz, menüyü biz güncelleriz. QR kodunuz aynı kalır, yeniden bastırmazsınız. Tek ödeme seçeneğinde ilk 3 ay, aylık destekte her ay dahildir.</p></details>
+</div></div></section>
+
+<style>
+.son{background:var(--red);color:#fff}
+.son p{font-size:19px;margin:16px 0 28px}
+.son .b{background:#fff;color:var(--deep);font-size:19px}
+#no{margin:18px 0 0;font-size:17px}
+footer{background:var(--deep);color:#ffe3e6;padding-block:26px;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between}
+</style>
+<section class="son" id="iletisim"><div class="w"><h2>Kafenizin örneğini hazırlayalım</h2><p>Menünüzün fotoğrafını gönderin, birkaç ürününüzle size özel bir örnek yapalım. Ücretsiz, bağlayıcı değil.</p><a class="b wa" href="#iletisim">WhatsApp’tan yazın</a><p id="no"></p></div></section>
+<footer><div class="w"><span>Growly Social, İstanbul</span><span>8 dilde QR menü, web sitesi, WhatsApp rezervasyon</span></div></footer>
+
+<script>{
+// ===== À MODIFIER : numéro WhatsApp sans + ni espaces, ex. 905xxxxxxxxx =====
+const WHATSAPP='905368854524';
+const $=i=>document.getElementById(i),S=s=>s.split('|');
+const mesaj='Merhaba, kafem için QR menü ve web sitesi hakkında bilgi almak istiyorum.';
+if(WHATSAPP){document.querySelectorAll('.wa').forEach(a=>{a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(mesaj);a.target='_blank';a.rel='noopener'});$('no').textContent='0'+WHATSAPP.slice(2).replace(/(\d{3})(\d{3})(\d{2})(\d{2})/,'$1 $2 $3 $4')}
+else $('no').textContent='WhatsApp numarası buraya eklenecek.';
+const DIL=S('Türkçe|English|العربية|Русский|Deutsch|Français|فارسی|Español'),KOD=['tr','en','ar','ru','de','fr','fa','es'];
+const M=[
+[110,S('Türk kahvesi|Turkish coffee|قهوة تركية|Кофе по-турецки|Türkischer Mokka|Café turc|قهوه ترک|Café turco'),S('kahve, şeker|coffee, sugar|قهوة، سكر|кофе, сахар|Kaffee, Zucker|café, sucre|قهوه، شکر|café, azúcar')],
+[260,S('Menemen|Eggs with tomato and pepper|بيض بالطماطم والفلفل|Яйца с помидорами и перцем|Eier mit Tomate und Paprika|Œufs, tomate et poivron|تخم‌مرغ با گوجه و فلفل|Huevos con tomate y pimiento'),S('yumurta, domates, biber, tereyağı|egg, tomato, pepper, butter|بيض، طماطم، فلفل، زبدة|яйцо, помидор, перец, масло|Ei, Tomate, Paprika, Butter|œuf, tomate, poivron, beurre|تخم‌مرغ، گوجه، فلفل، کره|huevo, tomate, pimiento, mantequilla')],
+[290,S('San Sebastian|Basque cheesecake|تشيز كيك الباسك|Баскский чизкейк|Baskischer Käsekuchen|Cheesecake basque|چیزکیک باسکی|Tarta de queso vasca'),S('krem peynir, yumurta, krema, un|cream cheese, egg, cream, flour|جبن كريمي، بيض، كريمة، دقيق|сливочный сыр, яйцо, сливки, мука|Frischkäse, Ei, Sahne, Mehl|fromage frais, œuf, crème, farine|پنیر خامه‌ای، تخم‌مرغ، خامه، آرد|queso crema, huevo, nata, harina')],
+[150,S('Ev limonatası|Homemade lemonade|ليموناضة منزلية|Домашний лимонад|Hausgemachte Limonade|Citronnade maison|لیموناد خانگی|Limonada casera'),S('limon, şeker, nane|lemon, sugar, mint|ليمون، سكر، نعناع|лимон, сахар, мята|Zitrone, Zucker, Minze|citron, sucre, menthe|لیمو، شکر، نعنا|limón, azúcar, menta')]];
+const AY=S('Masa ayırt|Book a table|احجز طاولة|Забронировать стол|Tisch reservieren|Réserver une table|رزرو میز|Reservar mesa');
+const goster=k=>{$('ayirt').textContent=AY[k];$('ek').lang=KOD[k];$('ek').dir=k==2||k==6?'rtl':'ltr';
+$('liste').innerHTML=M.map(([f,a,c])=>`<li><strong>${a[k]}</strong><span dir="ltr">${f} TL</span><small>${c[k]}</small></li>`).join('');
+[...$('dil').children].forEach((b,j)=>b.setAttribute('aria-pressed',j==k))};
+$('dil').innerHTML=DIL.map((d,k)=>`<button type="button" id="d-${KOD[k]}" lang="${KOD[k]}">${d}</button>`).join('');
+[...$('dil').children].forEach((b,k)=>b.onclick=()=>goster(k));goster(0);
+// çay tabağının kırmızı dilimleri
+$('dilim').innerHTML=Array.from({length:18},(_,k)=>`<path d="M200 200L181 18Q200 10 219 18z" transform="rotate(${k*20} 200 200)"/>`).join('');
+// süs amaçlı QR deseni (okutulamaz)
+const kare=(x,y)=>`<path fill-rule="evenodd" d="M${x} ${y}h21v21h-21zM${x+3} ${y+3}v15h15v-15zM${x+6} ${y+6}h9v9h-9z"/>`;
+let q=kare(68,32)+kare(111,32)+kare(68,75);
+for(let y=0;y<21;y++)for(let x=0;x<21;x++){const kose=(x<8&&y<8)||(x>12&&y<8)||(x<8&&y>12);if(!kose&&(x*7+y*13+x*y*3)%5<2)q+=`<rect x="${68.500+x*3}" y="${32.500+y*3}" width="3" height="3"/>`}
+$('qr').innerHTML=q;
+}</script>
+</body>
+</html>
